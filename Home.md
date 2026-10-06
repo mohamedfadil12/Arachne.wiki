@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/OWNER/REPO/main/banner.png" alt="Arachne" width="70%" />
+<img src="https://raw.githubusercontent.com/mohamedfadil12/Arachne/main/banner.png" alt="Arachne" width="70%" />
 
 ### Contrastive speech analytics & temporal flaw grounding
 Multimodal AI Hackathon 2026 · Track C
